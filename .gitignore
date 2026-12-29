@@ -1,0 +1,20 @@
+# Virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
+
+# Large climate / model files (adjust as needed)
+*.nc
+*.grib
+*.grib2
+*.hdf5
+*.h5
+*.parquet
+*.pt
+*.pth
+data/raw/
